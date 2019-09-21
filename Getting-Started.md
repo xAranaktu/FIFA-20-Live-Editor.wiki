@@ -1,4 +1,8 @@
 # Getting Started
+This is a brief walk-through tutorial that illustrates how to use run FIFA 20 Live Editor. Before you start using it, I'd recommend you to make a __backup of your current career mode save__ and regular backups of your further progress. Trust me, you don't want to start a new career after 5 seasons because something will screw up.
+Also, __remember to, tick checkboxes only when you are activating scripts or opening header__. If you tick checkbox near attributes (like 'headid' in manager table) it will freeze the value and it will be applied to all other players/maangers/etc., which is probably not something that you want. And the last thing but not least, **close cheat engine and restart the game if you are playing any of the online modes**. Otherwise, your account might be permanently banned by EA.
+
+***
 
 * Download necessary software (if you don't have any of those):
   * [Cheat Engine 6.8.1](https://github.com/cheat-engine/cheat-engine/releases/download/v6.8.1/CheatEngine681.exe)
@@ -17,6 +21,3 @@
 ***
 # Still confused?
 Check [Video Tutorials](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Video-Tutorials) page
-
-
-
