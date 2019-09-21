@@ -1,5 +1,5 @@
 # Getting Started
-***
+
 * Download necessary software (if you don't have any of those):
   * [Cheat Engine 6.8.1](https://github.com/cheat-engine/cheat-engine/releases/download/v6.8.1/CheatEngine681.exe)
   * [Latest version of Live Editor](https://www.patreon.com/xAranaktu/posts?tag=FIFA%2020)
@@ -14,6 +14,7 @@
 ![Opening Live Editor](https://i.imgur.com/zrzCHY0.gif)
 * Activate your favourite scripts and load career save. :)
 
+***
 # Still confused?
 Check Video Tutorials
 
