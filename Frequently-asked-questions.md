@@ -5,5 +5,8 @@
 * __Can you make a cheat for FUT/Pro Clubs?__
   - No, I can't. Stop asking about that.
 
-* __Can you add X/Y/Z ?__
+* __Can you add X/Y/Z?__
   - If you have got a request write [here](https://github.com/xAranaktu/FIFA-20-Live-Editor/labels/enhancement) and maybe one day you will see it added to the table.
+
+* __Where can I report bug?__
+  - [here](https://github.com/xAranaktu/FIFA-20-Live-Editor/labels/bug)
