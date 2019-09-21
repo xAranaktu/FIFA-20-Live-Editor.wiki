@@ -16,7 +16,7 @@
 
 ***
 # Still confused?
-Check Video Tutorials
+Check [Video Tutorials](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Video-Tutorials) page
 
 
 
