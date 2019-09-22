@@ -38,6 +38,15 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
   * Max_cards = 0
   * Max_injuries = 0
   * Don't lose stamina
+* **Transfer HUB**
+  * Change Release Clause value to 1$
+  * Allow Transfer approach
+* **Free & Unlimited Releasing Players**
+* **Gameplay**
+  * Injured players
+  * 5 stars skill moves
+  * Never Tired players
+  * Tired players
 ***
 ### Useful links
 * [Release Schedule](https://docs.google.com/spreadsheets/d/1XWSaUZJw8BEySWkXTpwMT1mY6xkBpoL5r1QwbA3V41c/edit?usp=sharing)
