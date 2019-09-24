@@ -44,9 +44,13 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
 * **Transfer HUB**
   * Change Release Clause value to 1$
   * Allow Transfer approach
+* **Player Contract**
+  * Contract Negotiation
 * **Free & Unlimited Releasing Players**
 * **Gameplay**
   * Unlimited SUBS (USER)
+  * Home/Away Unlimited subs (CPU)
+  * Home/Away Disable subs (CPU)
   * Match Timer
   * Home & Away team score
   * Injured players
