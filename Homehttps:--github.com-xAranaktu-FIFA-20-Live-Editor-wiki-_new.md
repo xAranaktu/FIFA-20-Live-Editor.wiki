@@ -3,8 +3,6 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
 
 ***
 ### Current Features available in the latest version of FIFA 20 Live Editor
-* **Volta**
-  * Skill Points
 * **Non-CM Related**
   * Dont Pause Game on AltTab
 * **Play As Player**
