@@ -1,6 +1,18 @@
 # List of Video "Tutorials"
-* [First run of FIFA 20 - Live Editor by Aranaktu](https://www.youtube.com/watch?v=E8lgMg6wvUc)
-* [GETTING STARTED! (FIFA 20 Live Editor/Cheat Table Tutorial #1) by FIFER](https://youtu.be/R3gP9mNXdRk)
-* [Editing attributes in player career mode by Aranaktu](https://youtu.be/ZzElrK8DU-8)
-* [Creating transfer offer in player career mode by Aranaktu](https://youtu.be/zRIv3skJvrU)
-* [Editing transfer budget by Aranaktu](https://youtu.be/Hpk8g495OJY)
+* **By FIFER**
+  * [GETTING STARTED! (FIFA 20 Live Editor/Cheat Table Tutorial #1)](https://youtu.be/R3gP9mNXdRk)
+  * [How to use the MSI installer! (FIFA 20 Live Editor/Cheat Table Tutorial #2)](https://youtu.be/o5-IBrC7yrs)
+
+* **By Aranaktu**
+  * [First run of FIFA 20 - Live Editor](https://www.youtube.com/watch?v=E8lgMg6wvUc)
+  * [Editing attributes in player career mode](https://youtu.be/ZzElrK8DU-8)
+  * [Creating transfer offer in player career mode](https://youtu.be/zRIv3skJvrU)
+  * [Editing transfer budget](https://youtu.be/Hpk8g495OJY)
+  * [CPU vs CPU (keyboard)](https://www.youtube.com/watch?v=RrQykLxFUuU)
+  * [CPU vs CPU (gamepad)](https://www.youtube.com/watch?v=5fwpjlJ35cQ)
+  * [Player Contract Negotiation](https://www.youtube.com/watch?v=0kIQSdgXLJ4)
+  * [Changing Manager Head Model](https://www.youtube.com/watch?v=lQZB8gRuuuw)
+  * [Real player as manager](https://www.youtube.com/watch?v=vuI3UUHMuuM)
+  * [Creating Job Offer from National Team](https://www.youtube.com/watch?v=7jfttQqgjQ4)
+  * [Creating Jon Offer from any Club](https://www.youtube.com/watch?v=YCzVbwaGCBI)
+  * [Editing player name in career mode](https://www.youtube.com/watch?v=UV9aAcrVeEw)
