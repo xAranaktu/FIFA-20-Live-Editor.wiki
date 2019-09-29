@@ -20,4 +20,7 @@ Also, __remember to, tick checkboxes only when you are activating scripts or ope
 
 ***
 # Still confused?
-Check [Video Tutorials](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Video-Tutorials) page
+Related [Video Tutorials](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Video-Tutorials):
+  * [GETTING STARTED! (FIFA 20 Live Editor/Cheat Table Tutorial #1)](https://youtu.be/R3gP9mNXdRk)
+  * [How to use the MSI installer! (FIFA 20 Live Editor/Cheat Table Tutorial #2)](https://youtu.be/o5-IBrC7yrs)
+  * [First run of FIFA 20 - Live Editor](https://www.youtube.com/watch?v=E8lgMg6wvUc)
