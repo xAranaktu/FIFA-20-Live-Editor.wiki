@@ -47,10 +47,20 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
   * Control Home Team
   * Control Away Team
 * **Youth Academy**
+  * Generate new report
+  * Generate players with custom ID
   * Send scout to any country
   * Set up multiple scouting networks in the same country
   * 15 Players per scout report
   * Reveal ovr and pot (of players found by your scout)
+  * PRIMARY_ATTRIBUTES_RANGE
+  * SECONDARY_ATTRIBUTES_RANGE
+  * Min player age for promotion = 12
+  * YOUTH_PLAYER_AGE_RANGE = [12, 16]
+  * Youth Player Retire At Age = 30
+  * 95 Potential
+  * 100% chance for 5* weak foot
+  * 100% chance for 5* skill moves
 * **Sim Match Settings**
   * Max_cards = 0
   * Max_injuries = 0
