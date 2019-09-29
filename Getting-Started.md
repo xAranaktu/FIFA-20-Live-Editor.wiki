@@ -7,9 +7,9 @@ Also, __remember to, tick checkboxes only when you are activating scripts or ope
 * Download necessary software (if you don't have any of those):
   * [Cheat Engine 6.8.1](https://github.com/cheat-engine/cheat-engine/releases/download/v6.8.1/CheatEngine681.exe)
   * [Latest version of Live Editor](https://www.patreon.com/xAranaktu/posts?tag=FIFA%2020)
-  * [Winrar](https://www.rarlab.com/download.htm) or [7zip](https://www.7-zip.org/)
+  * If you have downloaded .zip file then you also need [Winrar](https://www.rarlab.com/download.htm) or [7zip](https://www.7-zip.org/)
 * Install Cheat Engine 6.8.1
-* Unzip the content of downloaded Live Editor archive with Winrar/7zip (location doesn't matter) 
+* Install Live Editor if you downloaded .msi file or unzip the content of downloaded Live Editor archive with Winrar/7zip (location doesn't matter) if you have .zip file.
 [How to Unzip a File Using WinRAR](https://www.youtube.com/watch?v=Tpkk3NKk-Tw)
 * Run FIFA and enter main menu:
 ![FIFA 20 Main Menu](https://i.imgur.com/3xbuwc3.jpg)
