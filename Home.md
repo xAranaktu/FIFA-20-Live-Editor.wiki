@@ -20,6 +20,10 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * Last Name
     * Known As
     * Kit Name
+    * Birth Year
+    * Birth Month
+    * Birth Day
+    * Kit Number
 * **Players Training**
   * Unlimited Training Sessions
   * More efficient training
