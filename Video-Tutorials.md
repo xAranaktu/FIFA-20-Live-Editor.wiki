@@ -14,5 +14,5 @@
   * [Changing Manager Head Model](https://www.youtube.com/watch?v=lQZB8gRuuuw)
   * [Real player as manager](https://www.youtube.com/watch?v=vuI3UUHMuuM)
   * [Creating Job Offer from National Team](https://www.youtube.com/watch?v=7jfttQqgjQ4)
-  * [Creating Jon Offer from any Club](https://www.youtube.com/watch?v=YCzVbwaGCBI)
+  * [Creating Job Offer from any Club](https://www.youtube.com/watch?v=YCzVbwaGCBI)
   * [Editing player name in career mode](https://www.youtube.com/watch?v=UV9aAcrVeEw)
