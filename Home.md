@@ -13,6 +13,39 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
   * TeamPlayerLinks Table
   * Teams Table
   * Manager Table
+* **Unique Player Movement**
+  * Unique Run Style
+        * Sterling
+        * Robben
+        * Messi
+        * Fernando Torres
+        * Yaya Toure
+        * Jordi Alba
+        * Luis Suarez
+        * Kante
+        * Salah
+        * De Bruyne
+        * Lukaku
+        * Dybala
+        * Pogba
+    * Unique Sprint Style
+        * Messi
+        * Cristiano Ronaldo
+        * Robben
+        * Yaya Toure
+        * Bale
+        * Pogba
+        * Mbappe
+        * Neymar
+        * Lukaku
+        * Aubameyang
+        * Aguero
+        * A.Sanchez
+        * Dybala
+        * De Bruyne
+        * Salah
+        * Jordi Alba
+        * Alphonso Davies
 * **Editing Player**
   * Unlock "Edit Player" in career menu
   * Player Data
