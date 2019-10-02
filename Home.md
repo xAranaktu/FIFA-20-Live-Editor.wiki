@@ -98,6 +98,11 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
   * 95 Potential
   * 100% chance for 5* weak foot
   * 100% chance for 5* skill moves
+* **Match Settings**
+  * Change Stadium
+  * Time Of Day
+  * Half Length
+  * Weather
 * **Sim Match Settings**
   * Max_cards = 0
   * Max_injuries = 0
@@ -105,6 +110,7 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
 * **Transfer HUB**
   * Change Release Clause value to 1$
   * Allow Transfer approach
+  * Allow Loan approach
 * **Player Contract**
   * Contract Negotiation
   * Disable negotiation status checks
