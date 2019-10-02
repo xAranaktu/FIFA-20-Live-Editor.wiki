@@ -4,7 +4,10 @@ First of all, use the recommended Cheat Engine version. Which is [Cheat Engine 6
 ***
 
 * I get "Live Editor is ready to use" message, but Cheat Engine Window doesn't appear.
-* Drag & Drop "Live Editor.CETrainer" into Cheat Engnie window, as on [this video](https://www.youtube.com/watch?v=E8lgMg6wvUc).
+    * Drag & Drop "Live Editor.CETrainer" into Cheat Engnie window, as on [this video](https://www.youtube.com/watch?v=E8lgMg6wvUc).
 
 * "jmp already set. (...)" error.
-* Restart FIFA and Cheat Engine, maybe even your PC. If this bug suddenly appeared after game update then just delete "offsets.ini" file from "Documents\FIFA 20\Live Editor\data"
+    * Restart FIFA and Cheat Engine, maybe even your PC. If this bug suddenly appeared after game update then just delete "offsets.ini" file from "Documents\FIFA 20\Live Editor\data"
+
+* "Failure determining what FIFA20.exe means"
+    * use "cheatengine-x86_64.exe" not "cheatengine-i386.exe"
