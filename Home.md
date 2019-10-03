@@ -5,9 +5,11 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
 ### Current Features available in the latest version of FIFA 20 Live Editor
 * **Non-CM Related**
   * Dont Pause Game on AltTab
+  * Free Fly Camera
 * **Play As Player**
   * Positive decision on transfer request
   * Create Transfer Offer
+  * Accomplishments
 * **FIFA Database Tables**
   * Players Table (Allowing you to edit players)
   * TeamPlayerLinks Table
@@ -64,6 +66,7 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
   * Training sim - A
 * **Manager**
   * Manager Rating - 99
+  * seasoncount = 1
 * **Club Finances**
   * Transfer Budget pointer
 * **Hire Scouts**
