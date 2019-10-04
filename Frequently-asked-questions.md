@@ -10,3 +10,11 @@
 
 * __Where can I report bug?__
   - [here](https://github.com/xAranaktu/FIFA-20-Live-Editor/labels/bug)
+
+* __How can I use lua scripts from "users lua scripts" folder?__
+  - Activate "FIFA Database Tables" script
+  - Load your CM save
+  - Open Lua Engine in Cheat Engine (Memory view -> Tools -> Lua Engine)
+  - In top left corner of Lua Engine Window click on File -> Open Script 
+  - Click on 'Execute' button to execute script and wait for 'done' message box.
+
