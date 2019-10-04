@@ -19,3 +19,5 @@
   - In top left corner of Lua Engine Window click on File -> Open Script 
   - Click on 'Execute' button to execute script and wait for 'done' message box.
 
+* __How can I make my changes in player career mode permanent?__
+  - To "save" the changes you need to enter "Edit Pro" after you have edited your player. As shown on [this video](https://youtu.be/ZzElrK8DU-8)
