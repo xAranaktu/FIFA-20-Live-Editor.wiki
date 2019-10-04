@@ -12,6 +12,7 @@
   - [here](https://github.com/xAranaktu/FIFA-20-Live-Editor/labels/bug)
 
 * __How can I use lua scripts from "users lua scripts" folder?__
+  - [Video showing how to use "real_manager_as_manager.lua" script](https://www.youtube.com/watch?v=lQZB8gRuuuw)
   - Activate "FIFA Database Tables" script
   - Load your CM save
   - Open Lua Engine in Cheat Engine (Memory view -> Tools -> Lua Engine)
