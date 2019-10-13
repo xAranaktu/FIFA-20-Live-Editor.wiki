@@ -16,3 +16,5 @@
   * [Creating Job Offer from National Team](https://www.youtube.com/watch?v=7jfttQqgjQ4)
   * [Creating Job Offer from any Club](https://www.youtube.com/watch?v=YCzVbwaGCBI)
   * [Editing player name in career mode](https://www.youtube.com/watch?v=UV9aAcrVeEw)
+  * [Icons in Career Mode](https://www.youtube.com/watch?v=SzBYtv5oseY)
+  * [Copy from Retro FUT Cards](https://youtu.be/2mV5UUK1glg)
