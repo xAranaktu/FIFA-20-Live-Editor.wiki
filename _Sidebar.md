@@ -4,3 +4,4 @@
 * [Video Tutorials](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Video-Tutorials)
 * Guides
   * [Auto Activating scripts](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Auto-Activating-scripts-at-startup)
+  * [Editing player age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
