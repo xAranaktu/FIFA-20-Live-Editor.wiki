@@ -21,3 +21,6 @@
 
 * __How can I make my changes in player career mode permanent?__
   - To "save" the changes you need to enter "Edit Pro" after you have edited your player. As shown on [this video](https://youtu.be/ZzElrK8DU-8)
+
+* __How can I edit player age?__
+  - [Editing player age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
