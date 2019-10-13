@@ -1,0 +1,6 @@
+* [Home](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki)
+* [F.A.Q](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Frequently-asked-questions)
+* [Troubleshooting](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Troubleshooting)
+* [Video Tutorials](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Video-Tutorials)
+* Guides
+  * [Auto Activating scripts](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Auto-Activating-scripts-at-startup)
