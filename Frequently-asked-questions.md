@@ -2,6 +2,9 @@
 * __Can my Origin account be banned for using Live Editor?__
   - Well, I can't guarantee anything, but if you only will use it in career then, imo. for 99% no. If you will use it online then yes, sooner or later your account will be banned (even if you use it by accident, so make sure you always turn off cheat engine and restart fifa before you enter online mode)
 
+* __Which Cheat Engine version should I use?__
+  - [Cheat Engine 6.8.1](https://github.com/cheat-engine/cheat-engine/releases/download/v6.8.1/CheatEngine681.exe)
+
 * __Can you make a cheat for FUT/Pro Clubs?__
   - No, I can't. Stop asking about that.
 
@@ -21,6 +24,18 @@
 
 * __How can I make my changes in player career mode permanent?__
   - To "save" the changes you need to enter "Edit Pro" after you have edited your player. As shown on [this video](https://youtu.be/ZzElrK8DU-8)
+
+* __Is there anyway to replace Piemonte Calcio by Juventus?__
+  - Not with this tool. However, it's possible to create a mod with [Frosty Tool Suite](http://frostytoolsuite.com/) which will replace kits, club badge and change team name.
+
+* __Where I can find teamid/playerid/bootid etc.?__
+  - For teamids and playerids I use [sofifa](https://sofifa.com/) or [FIFATracker](https://fifatracker.net)
+  - Head Models/Stadiums/Nationalities/Boots and a few others you can find in [FIFA 20 IDs sheet](https://docs.google.com/spreadsheets/d/1-2wnDyG9PPU7Z8bdf1EPYWwXN_H2o6M8NOmwda_Z0oo/edit#gid=2051219731)
+  - Some of the IDs can be also found in [game database](http://soccergaming.com/index.php?threads/fifa-20-default-database.6467140/)
+
+* __Can I use icons in career mode?__
+  - Yes, there are a few squadfiles with icons on [soccer gaming forum](http://soccergaming.com/index.php?forums/fifa-20-mods-patches-total-conversions.226/). 
+  - If you want to add icons to your existing career save, guide for this is [here](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Creating-icons-in-career)
 
 * __How can I edit player age?__
   - [Editing player age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
