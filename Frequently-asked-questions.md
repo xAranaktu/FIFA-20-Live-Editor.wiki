@@ -39,3 +39,6 @@
 
 * __How can I edit player age?__
   - [Editing player age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
+
+* __How can I change stadium?__
+  - For permanent stadium change you will need to edit "career_managerpref" and "teamstadiumlinks" database tables (but better to do it with [RDBM](https://doctorfidel.wordpress.com/2011/09/08/ea-sports-fifa-12-features/)) and maybe "stadiumassignments" table too
