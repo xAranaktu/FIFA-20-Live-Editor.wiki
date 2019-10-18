@@ -1,6 +1,7 @@
 Video version of this guide is available [here](https://www.youtube.com/watch?v=zvHtt_-0v7Y)
 
 In Live Editor v20.1.2.0 and newer you can transfer players between teams through "Transfer Players" in GUI.
+
 ![GUI](https://i.imgur.com/NtavOam.png)
 
 **Important!**
