@@ -18,3 +18,4 @@
   * [Editing player name in career mode](https://www.youtube.com/watch?v=UV9aAcrVeEw)
   * [Icons in Career Mode](https://www.youtube.com/watch?v=SzBYtv5oseY)
   * [Copy from Retro FUT Cards](https://youtu.be/2mV5UUK1glg)
+  * [Transfer players between teams in career mode](https://youtu.be/zvHtt_-0v7Y)
