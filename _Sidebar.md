@@ -8,3 +8,4 @@
   * [Editing player name](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-player-name)
   * [Transfering players](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Transfering-Players-Between-Teams)
   * [Creating icons in career mode](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Creating-icons-in-career)
+  * [Editing outfit of a manager with edited head model](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-outfit-of-a-manager-with-edited-head-model)
