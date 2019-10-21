@@ -27,6 +27,7 @@ Match-fixing allows you to set the exact score of any upcoming game. You can als
 TeamIDs can be found on [sofifa](https://sofifa.com/)
 
 6. After you fill all inputs you can simulate your game
+
 ![](https://i.imgur.com/zCInSC3.png)
 
 7. Done :)
