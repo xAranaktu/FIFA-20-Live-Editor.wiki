@@ -19,3 +19,5 @@
   * [Icons in Career Mode](https://www.youtube.com/watch?v=SzBYtv5oseY)
   * [Copy from Retro FUT Cards](https://youtu.be/2mV5UUK1glg)
   * [Transfer players between teams in career mode](https://youtu.be/zvHtt_-0v7Y)
+  * [Match schedule editor](https://www.youtube.com/watch?v=Uf6d-15VrZQ)
+  * [Match-fixing](https://www.youtube.com/watch?v=73n-sZIpOx0)
