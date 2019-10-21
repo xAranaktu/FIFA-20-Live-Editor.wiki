@@ -5,7 +5,7 @@ Match Schedule Editor allows you to change the date of your upcoming games. I su
 1. Load your career mode save
 2. Activate "Fixture Edit" script
 
-![](https://i.imgur.com/vJWAbig.png)
+![](https://i.imgur.com/Aq3G1jG.png)
 
 3. In game open "Calendar" and go to the month with games that you want to edit.
 
