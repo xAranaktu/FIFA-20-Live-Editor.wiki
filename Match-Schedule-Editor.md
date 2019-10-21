@@ -3,7 +3,7 @@ Video version of this guide is available [here](https://www.youtube.com/watch?v=
 Match Schedule Editor allows you to change the date of your upcoming games. I suggest changing date only of your league matches.
 
 1. Load your career mode save
-2. Activate "Match Fixing" script
+2. Activate "Fixture Edit" script
 
 ![](https://i.imgur.com/vJWAbig.png)
 
