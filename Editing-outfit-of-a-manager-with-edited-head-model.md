@@ -5,7 +5,7 @@ After using "real_player_as_manager.lua" or "real_manager_headmodel.lua" scripts
 In v20.1.2.0 I've added to "Manager" section script called "Make ManagerID editable".
 Usage is pretty simple.
 1. Activate "Make ManagerID editable"
-2. Change value of "ManagerID". For head models from players manager id will be the same as playerid. If it's still not working then try playerid+1, same with managerid. In example, Messi managerid will be 158023 or 158024.
+2. Change value of "ManagerID". For head models from players manager id will be the same as playerid. If it's still not working then try playerid+1 or even 99999, same with managerid. In example, Messi managerid will be 158023 or 158024 or 99999.
 ![](https://i.imgur.com/h9mHjoY.png)
 3. After done that you can enter "Edit Manager" in-game and change outfit.
 ![](https://i.imgur.com/Rwg5L7A.png)
