@@ -45,3 +45,6 @@
 
 * __How can I change stadium?__
   - [Here is the tutorial](http://soccergaming.com/index.php?threads/tut-how-to-change-stadium.6467409/)
+
+* __How can I make my player captain in player career mode?__
+  - For your player be a captain in Virtual Pro, he has to have Trait Leadership, and he must be the only player in the team to have this Trait. _Thanks to @MC KLEBINHO#0373 for figuring it out._
