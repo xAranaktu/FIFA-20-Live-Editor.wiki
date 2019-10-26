@@ -48,3 +48,23 @@
 
 * __How can I make my player captain in player career mode?__
   - For your player be a captain in Virtual Pro, he has to have Trait Leadership, and he must be the only player in the team to have this Trait. _Thanks to @MC KLEBINHO#0373 for figuring it out._
+
+* __What does the primary and secondary attributes range do?__
+  - With this script you can controll base attributes of the players that your youth scout brings you. When the game is generating new player it's using these ranges to define how good player will be at the beginning of his career. Which attributes are primary and which are secondary depends on what type of players your scout is trying to find. For example for "attack minded" type, primary attributes are:
+
+    - DRIBBLING
+    - SHOT POWER
+    - VISION
+    - INTERCEPTIONS
+    - MARKING
+    - CURVE
+
+  secondary:
+
+    - STAMINA
+    - ACCELERATION
+    - BALANCE
+    - SPRINT SPEED
+  so, when you have set PRIMARY_ATTRIBUTES_RANGE = [10, 20] and now when game is generating new attack minded player with 60 dribbling it will also add a random number from range 10-20 to this 60 dribbling. So he may end up with 70-80 dribbling.
+
+  WARNING! In FIFA 18 I've noticed that this script is reponsible for generating regens with very high ovr. In my career Ronaldo regen had ~88 ovr at 16 yo, same with Buffon and other good players.
