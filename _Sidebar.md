@@ -1,4 +1,5 @@
 * [Home](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki)
+* [Getting Started](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Getting-Started)
 * [F.A.Q](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Frequently-asked-questions)
 * [Troubleshooting](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Troubleshooting)
 * [Video Tutorials](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Video-Tutorials)
