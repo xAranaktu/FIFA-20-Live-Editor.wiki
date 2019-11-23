@@ -28,6 +28,9 @@
 * __Is there anyway to replace Piemonte Calcio by Juventus?__
   - Not with this tool. However, it's possible to create a mod with [Frosty Tool Suite](http://frostytoolsuite.com/) which will replace kits, club badge and change team name.
 
+* __Can I buy player who “recently joined a club”?__
+  - Yes, you need to edit "playerjointeamdate". Value "158229" should be fine. You will find it in "FIFA Database->Database Tables->Players table->Player Info".
+
 * __Where I can find teamid/playerid/bootid etc.?__
   - For teamids and playerids I use [sofifa](https://sofifa.com/) or [FIFATracker](https://fifatracker.net)
   - Head Models/Stadiums/Nationalities/Boots and a few others you can find in [FIFA 20 IDs sheet](https://docs.google.com/spreadsheets/d/1-2wnDyG9PPU7Z8bdf1EPYWwXN_H2o6M8NOmwda_Z0oo/edit#gid=2051219731)
@@ -36,6 +39,9 @@
 * __Can I use icons in career mode?__
   - Yes, there are a few squadfiles with icons on [soccer gaming forum](http://soccergaming.com/index.php?forums/fifa-20-mods-patches-total-conversions.226/). 
   - If you want to add icons to your existing career save, guide for this is [here](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Creating-icons-in-career)
+
+* __Can I change player head model?__
+  - [Changing Player Head Model](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Changing-Player-Head-Model)
 
 * __How can I edit player age?__
   - [Editing player age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
