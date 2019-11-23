@@ -49,6 +49,14 @@
 * __How can I make my player captain in player career mode?__
   - For your player be a captain in Virtual Pro, he has to have Trait Leadership, and he must be the only player in the team to have this Trait. _Thanks to @MC KLEBINHO#0373 for figuring it out._
 
+* __Can I play single career save for more than 15 seasons?__
+  - Under "Manager" there is an script called "seasoncount = 1". Activate this script in your 14th season, one or two weeks before season ends and save your career. Do it only once, a do not use this earlier as it may break your career .seasoncount is one of the fields stored in 'career_users' database table.
+  when seasoncount is >= 15 at the end of the season then your career will be over,
+  you will get an email about your retirement and you will be not able to contiune your
+  game.
+  With this script you should be able to play around 15 seasons more.
+
+
 * __What does the primary and secondary attributes range do?__
   - With this script you can controll base attributes of the players that your youth scout brings you. When the game is generating new player it's using these ranges to define how good player will be at the beginning of his career. Which attributes are primary and which are secondary depends on what type of players your scout is trying to find. For example for "attack minded" type, primary attributes are:
 
