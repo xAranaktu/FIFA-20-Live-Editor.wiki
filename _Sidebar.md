@@ -8,6 +8,7 @@
   * [Editing player age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
   * [Editing player name](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-player-name)
   * [Editing player commentary](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-player-commentary)
+  * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Changing-Player-Head-Model)
   * [Transfering players](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Transfering-Players-Between-Teams)
   * [Match-fixing](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Match-fixing)
   * [Schedule Editor](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Match-Schedule-Editor)
