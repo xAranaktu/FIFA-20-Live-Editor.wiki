@@ -78,6 +78,9 @@
 * __How do I change player value?__
   - Player value is calculated dynamically. Which means it's not stored anywhere. To edit player value you need to edit factors that are used to calculate it. The most important factors are player attributes (which will change overall rating), age and potential.
 
+* __Can I edit transfer budget of a team managed by the computer?__
+  - No. Teams managed by CPU doesn't have transfer budgets in FIFA.
+
 
 * __What does the primary and secondary attributes range do?__
   - With this script you can controll base attributes of the players that your youth scout brings you. When the game is generating new player it's using these ranges to define how good player will be at the beginning of his career. Which attributes are primary and which are secondary depends on what type of players your scout is trying to find. For example for "attack minded" type, primary attributes are:
