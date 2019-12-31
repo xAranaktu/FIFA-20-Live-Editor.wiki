@@ -67,11 +67,11 @@
 
 * __Is it possible to change the board expectations?__
   - Objectives priority can be changed through editing "teams" table with CT/RDBM. I recommend RDBM for this.
-    Youth Development objective - "youthdevelopment" field
-    Brand Exposure objective - "popularity" field (?)
-    Financial objective - "profitability" field (?)
-    Domestic success objective - "domesticprestige" field
-    Continental success objective - "internationalprestige" field
+     - Youth Development objective - "youthdevelopment" field
+     - Brand Exposure objective - "popularity" field (?)
+     - Financial objective - "profitability" field (?)
+     - Domestic success objective - "domesticprestige" field
+     - Continental success objective - "internationalprestige" field
 
     Higher value = harder objective
 
