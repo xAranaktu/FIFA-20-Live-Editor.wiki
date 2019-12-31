@@ -65,6 +65,17 @@
 * __Can I set/change player commentary?__
   - Yes. -> [Editing player commentary](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-player-commentary)
 
+* __Is it possible to change the board expectations?__
+  - Objectives priority can be changed through editing "teams" table with CT/RDBM. I recommend RDBM for this.
+    Youth Development objective - "youthdevelopment" field
+    Brand Exposure objective - "popularity" field (?)
+    Financial objective - "profitability" field (?)
+    Domestic success objective - "domesticprestige" field
+    Continental success objective - "internationalprestige" field
+
+    Higher value = harder objective
+
+
 * __What does the primary and secondary attributes range do?__
   - With this script you can controll base attributes of the players that your youth scout brings you. When the game is generating new player it's using these ranges to define how good player will be at the beginning of his career. Which attributes are primary and which are secondary depends on what type of players your scout is trying to find. For example for "attack minded" type, primary attributes are:
 
