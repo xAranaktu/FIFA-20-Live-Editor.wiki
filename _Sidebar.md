@@ -5,9 +5,10 @@
 * [Video Tutorials](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Video-Tutorials)
 * Guides
   * [Auto Activating scripts](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Auto-Activating-scripts-at-startup)
-  * [Editing player age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
-  * [Editing player name](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-player-name)
-  * [Editing player commentary](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-player-commentary)
+  * [Editing Player](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player)
+  * [Editing Player Age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
+  * [Editing Player Name](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-player-name)
+  * [Editing Player Commentary](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-player-commentary)
   * [Changing Player Head Model](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Changing-Player-Head-Model)
   * [Transfering players](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Transfering-Players-Between-Teams)
   * [Match-fixing](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Match-fixing)
