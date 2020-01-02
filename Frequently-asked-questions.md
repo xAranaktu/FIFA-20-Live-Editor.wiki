@@ -81,6 +81,8 @@
 * __Can I edit transfer budget of a team managed by the computer?__
   - No. Teams managed by CPU doesn't have transfer budgets in FIFA.
 
+* __What does modifier do?__
+  - As you probably know, game has formulas to calculate player overall basing on player attributes. `modifier` field that you can find in-game database table called `players` is responsible for modifying player overall rating without touching his attributes. Value for it can be from `-5` to `5`. For example, if player ovr calculated by the game is `80` and `modifier` value is `1` then player ovr in-game will be `81`.
 
 * __What does the primary and secondary attributes range do?__
   - With this script you can controll base attributes of the players that your youth scout brings you. When the game is generating new player it's using these ranges to define how good player will be at the beginning of his career. Which attributes are primary and which are secondary depends on what type of players your scout is trying to find. For example for "attack minded" type, primary attributes are:
