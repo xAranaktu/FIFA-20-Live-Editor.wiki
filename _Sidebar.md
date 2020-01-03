@@ -15,3 +15,4 @@
   * [Schedule Editor](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Match-Schedule-Editor)
   * [Creating icons in career mode](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Creating-icons-in-career)
   * [Editing outfit of a manager with edited head model](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-outfit-of-a-manager-with-edited-head-model)
+  * [CPUvsCPU](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/CPUvsCPU)
