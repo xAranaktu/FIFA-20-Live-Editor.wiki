@@ -486,6 +486,615 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
       * `?` 
       * `?` 
       * `?` 
+* **FIFA Database Tables** 
+  * _Players Table_ 
+    * _Player Info_ 
+      * `playerid` 
+      * `nationality` 
+      * `modifier` 
+      * `overallrating` 
+      * `potential` 
+      * `preferredposition1` 
+      * `preferredposition2` 
+      * `preferredposition3` 
+      * `preferredposition4` 
+      * `preferredfoot` 
+      * `firstnameid` 
+      * `lastnameid` 
+      * `commonnameid` 
+      * `playerjerseynameid` 
+      * `attackingworkrate` 
+      * `defensiveworkrate` 
+      * `playerjointeamdate` 
+      * `contractvaliduntil` 
+      * `internationalrep` 
+      * `skillmoves` 
+      * `weakfootabilitytypecode` 
+      * `birthdate` 
+      * `isretiring` 
+      * `gender` 
+    * _Attributes_ 
+      * _Technical_ 
+        * `standingtackle` 
+        * `dribbling` 
+        * `slidingtackle` 
+        * `crossing` 
+        * `shortpassing` 
+        * `ballcontrol` 
+        * `headingaccuracy` 
+        * `longpassing` 
+        * `marking` 
+        * `curve` 
+        * `volleys` 
+        * `freekickaccuracy` 
+        * `shotpower` 
+        * `finishing` 
+        * `longshots` 
+        * `penalties` 
+      * _Physical_ 
+        * `jumping` 
+        * `strength` 
+        * `balance` 
+        * `stamina` 
+        * `acceleration` 
+        * `agility` 
+        * `sprintspeed` 
+      * _Mental_ 
+        * `att positioning` 
+        * `reactions` 
+        * `composure` 
+        * `interceptions` 
+        * `aggression` 
+        * `vision` 
+      * _Goalkeeping_ 
+        * `gkdiving` 
+        * `gkpositioning` 
+        * `gkreflexes` 
+        * `gkkicking` 
+        * `gkhandling` 
+    * _Traits_ 
+      * _Traits1_ 
+        * `Long Throw-in` 
+        * `Power FK` 
+        * `Injury Prone` 
+        * `Solid Player` 
+        * `Dives into Tackles (CPU)` 
+        * `Nothing?` 
+        * `Leadership` 
+        * `Early Crosser` 
+        * `Finesse Shot` 
+        * `Flair` 
+        * `Long Passer (CPU)` 
+        * `Long Shot Taker (CPU)` 
+        * `Speed Dribbler (CPU)` 
+        * `Playmaker (CPU)` 
+        * `GK Long Throw` 
+        * `Power Header` 
+        * `Giant Throw-in` 
+        * `Outside Foot Shot` 
+        * `Swerve Pass` 
+        * `Second Wind` 
+        * `Flair Passes` 
+        * `Bicycle Kicks` 
+        * `GK Flat Kick` 
+        * `One Club Player` 
+        * `Team Player` 
+        * `Chip Shot (CPU)` 
+        * `Technical Dribbler (CPU)` 
+        * `GK Rushes Out of Goal` 
+        * `GK Cautious with Crosses` 
+        * `GK Comes for Crosses` 
+      * _Traits2_ 
+        * `Nothing?` 
+        * `GK Saves with Feet` 
+        * `Set Play Specialist` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+        * `Nothing?` 
+    * _Accessories_ 
+      * `smallsidedshoetypecode` 
+      * `shoetypecode` 
+      * `shoecolorcode2` 
+      * `shoecolorcode1` 
+      * `gkglovetypecode` 
+      * `shoedesigncode` 
+      * `accessorycolourcode1` 
+      * `accessorycolourcode2` 
+      * `accessorycolourcode3` 
+      * `accessorycolourcode4` 
+      * `accessorycode1` 
+      * `accessorycode2` 
+      * `accessorycode3` 
+      * `accessorycode4` 
+    * _Appearance_ 
+      * `headassetid` 
+      * `headtypecode` 
+      * `hairtypecode` 
+      * `height` 
+      * `weight` 
+      * `haircolorcode` 
+      * `eyecolorcode` 
+      * `facialhaircolorcode` 
+      * `headclasscode` 
+      * `jerseystylecode` 
+      * `skintypecode` 
+      * `skintonecode` 
+      * `hashighqualityhead` 
+      * `headvariation` 
+      * `bodytypecode` 
+      * `hairstylecode` 
+      * `sideburnscode` 
+      * `facialhairtypecode` 
+      * `eyebrowcode` 
+      * `tattoohead` 
+      * `tattoofront` 
+      * `tattooback` 
+      * `tattoorightarm` 
+      * `tattooleftarm` 
+      * `tattoorightleg` 
+      * `tattooleftleg` 
+      * `shortstyle` 
+      * `jerseyfit` 
+      * `jerseysleevelengthcode` 
+      * `socklengthcode` 
+    * _Other_ 
+      * `faceposerpreset` 
+      * `emotion` 
+      * `hasseasonaljersey` 
+      * `personality` 
+      * `animpenaltiesapproachcode` 
+      * `skillmoveslikelihood` 
+      * `gksavetype` 
+      * `gkkickstyle` 
+      * `avatarpomid` 
+      * `animfreekickstartposcode` 
+      * `animpenaltieskickstylecode` 
+      * `animpenaltiesmotionstylecode` 
+      * `animpenaltiesstartposcode` 
+      * `runstylecode` 
+      * `finishingcode1` 
+      * `finishingcode2` 
+      * `runningcode1` 
+      * `runningcode2` 
+      * `iscustomized` 
+      * `usercaneditname` 
+  * _TeamPlayerLinks Table_ 
+    * `playerid` 
+    * `teamid` 
+    * `artificialkey` 
+    * `position` 
+    * `jerseynumber` 
+    * `form` 
+    * `isamongtopscorers` 
+    * `yellows` 
+    * `isamongtopscorersinteam` 
+    * `leaguegoals` 
+    * `leaguegoalsprevmatch` 
+    * `injury` 
+    * `leagueappearances` 
+    * `istopscorer` 
+    * `leaguegoalsprevthreematches` 
+    * `reds` 
+  * _Teams Table_ 
+    * `attackrating` 
+    * `ballid` 
+    * `bodytypeid` 
+    * `assetid` 
+    * `teamname` 
+    * `transferbudget` 
+    * `trait1vequal` 
+    * `trait1vstrong` 
+    * `leftcornerkicktakerid` 
+    * `longkicktakerid` 
+    * `rightcornerkicktakerid` 
+    * `captainid` 
+    * `leftfreekicktakerid` 
+    * `penaltytakerid` 
+    * `rightfreekicktakerid` 
+    * `freekicktakerid` 
+    * `trait1vweak` 
+    * `clubworth` 
+    * `teamstadiumcapacity` 
+    * `teamid` 
+    * `trainingstadium` 
+    * `cityid` 
+    * `rivalteam` 
+    * `teamcolor1r` 
+    * `teamcolor3r` 
+    * `teamcolor1g` 
+    * `teamcolor3g` 
+    * `teamcolor2b` 
+    * `longitude` 
+    * `foundationyear` 
+    * `latitude` 
+    * `opponentstrongthreshold` 
+    * `opponentweakthreshold` 
+    * `teamcolor2g` 
+    * `genericint1` 
+    * `matchdayattackrating` 
+    * `matchdaymidfieldrating` 
+    * `matchdayoverallrating` 
+    * `midfieldrating` 
+    * `overallrating` 
+    * `defenserating` 
+    * `matchdaydefenserating` 
+    * `utcoffset` 
+    * `domesticprestige` 
+    * `teamcolor2r` 
+    * `youthdevelopment` 
+    * `offensivewidth` 
+    * `profitability` 
+    * `defensivedepth` 
+    * `flamethrowercannon` 
+    * `playersinboxcross` 
+    * `popularity` 
+    * `defensivewidth` 
+    * `crowdskintonecode` 
+    * `iscompetitionpoleflagenabled` 
+    * `iscompetitionscarfenabled` 
+    * `jerseytype` 
+    * `playersinboxcorner` 
+    * `playersinboxfk` 
+    * `defensivestyle` 
+    * `ethnicity` 
+    * `internationalprestige` 
+    * `isbannerenabled` 
+    * `offensivestyle` 
+    * `personalityid` 
+    * `suitvariationid` 
+    * `domesticcups` 
+    * `favoriteteamsheetid` 
+    * `form` 
+    * `genericbanner` 
+    * `genericint2` 
+    * `hasstandingcrowd` 
+    * `hastifo` 
+    * `hasvikingclap` 
+    * `iscompetitioncrowdcardsenabled` 
+    * `leaguetitles` 
+    * `numtransfersin` 
+    * `powid` 
+    * `prev_el_champ` 
+    * `skinnyflags` 
+    * `stanchionflamethrower` 
+    * `suittypeid` 
+    * `teamcolor1b` 
+    * `teamcolor3b` 
+    * `uefa_cl_wins` 
+    * `uefa_consecutive_wins` 
+    * `uefa_el_wins` 
+  * _Manager Table_ 
+    * `haircolorcode` 
+    * `facialhairtypecode` 
+    * `managerid` 
+    * `hairtypecode` 
+    * `headtypecode` 
+    * `firstname` 
+    * `height` 
+    * `seasonaloutfitid` 
+    * `weight` 
+    * `hashighqualityhead` 
+    * `gender` 
+    * `commonname` 
+    * `headassetid` 
+    * `ethnicity` 
+    * `surname` 
+    * `faceposerpreset` 
+    * `teamid` 
+    * `eyebrowcode` 
+    * `eyecolorcode` 
+    * `personalityid` 
+    * `headclasscode` 
+    * `nationality` 
+    * `sideburnscode` 
+    * `skintypecode` 
+    * `headvariation` 
+    * `skintonecode` 
+    * `outfitid` 
+    * `hairstylecode` 
+    * `bodytypecode` 
+    * `facialhaircolorcode` 
+  * _Teamkits Table_ 
+    * `teamtechid` 
+    * `teamkitid` 
+    * `teamkittypetechid` 
+    * `captainarmband` 
+    * _Badge_ 
+      * `jerseyrightsleevebadge` 
+      * `jerseyleftsleevebadge` 
+      * `chestbadge` 
+    * _Fonts_ 
+      * `jerseynamefonttype` 
+      * `shortsnumberfonttype` 
+      * `numberfonttype` 
+    * _Shorts Number Colour 1_ 
+      * `R` 
+      * `G` 
+      * `B` 
+    * _Shorts Number Colour 2_ 
+      * `R` 
+      * `G` 
+      * `B` 
+    * _Shorts Number Colour 3_ 
+      * `R` 
+      * `G` 
+      * `B` 
+    * _Jersey Number Colour 1_ 
+      * `R` 
+      * `G` 
+      * `B` 
+    * _Jersey Number Colour 2_ 
+      * `R` 
+      * `G` 
+      * `B` 
+    * _Jersey Number Colour 3_ 
+      * `R` 
+      * `G` 
+      * `B` 
+    * _Team Colour_ 
+      * _Primary_ 
+        * `Percent` 
+        * `R` 
+        * `G` 
+        * `B` 
+      * _Secondary_ 
+        * `R` 
+        * `G` 
+        * `B` 
+        * `Percent` 
+      * _Tertiary_ 
+        * `Percent` 
+        * `R` 
+        * `G` 
+        * `B` 
+    * _Rest_ 
+      * `jerseynamecolorr` 
+      * `jerseynamecolorb` 
+      * `jerseynamecolorg` 
+      * `jerseycollargeometrytype` 
+      * `jerseybacknameplacementcode` 
+      * `shortsnumberplacementcode` 
+      * `dlc` 
+      * `hasadvertisingkit` 
+      * `isembargoed` 
+      * `isinheritbasedetailmap` 
+      * `islocked` 
+      * `jerseybacknamefontcase` 
+      * `jerseyfit` 
+      * `jerseyfrontnumberplacementcode` 
+      * `jerseynamelayouttype` 
+      * `jerseyrenderingdetailmaptype` 
+      * `jerseyshapestyle` 
+      * `powid` 
+      * `renderingmaterialtype` 
+      * `shortsrenderingdetailmaptype` 
+      * `shortstyle` 
+      * `year` 
+  * _Competitionkits Table_ 
+    * `competitionid` 
+    * `jerseybacknamefontcase` 
+    * `jerseybacknameplacementcode` 
+    * `jerseyfrontnumberplacementcode` 
+    * `jerseynamecolorb` 
+    * `jerseynamecolorg` 
+    * `jerseynamecolorr` 
+    * `jerseynamefonttype` 
+    * `jerseynamelayouttype` 
+    * `jerseynumbercolorprimb` 
+    * `jerseynumbercolorprimg` 
+    * `jerseynumbercolorprimr` 
+    * `jerseynumbercolorsecb` 
+    * `jerseynumbercolorsecg` 
+    * `jerseynumbercolorsecr` 
+    * `jerseynumbercolorterb` 
+    * `jerseynumbercolorterg` 
+    * `jerseynumbercolorterr` 
+    * `numberfonttype` 
+    * `shortsnumbercolorprimb` 
+    * `shortsnumbercolorprimg` 
+    * `shortsnumbercolorprimr` 
+    * `shortsnumbercolorsecb` 
+    * `shortsnumbercolorsecg` 
+    * `shortsnumbercolorsecr` 
+    * `shortsnumbercolorterb` 
+    * `shortsnumbercolorterg` 
+    * `shortsnumbercolorterr` 
+    * `shortsnumberfonttype` 
+    * `shortsnumberplacementcode` 
+    * `teamkittypetechid` 
+    * `teamtechid` 
+    * `year` 
+  * _LeagueTeamLinks Table_ 
+    * `teamform` 
+    * `teamid` 
+    * `artificialkey` 
+    * `leagueid` 
+    * `prevleagueid` 
+    * `teamshortform` 
+    * `teamlongform` 
+    * `currenttableposition` 
+    * `previousyeartableposition` 
+    * `nummatchesplayed` 
+    * `objective` 
+    * `highestpossible` 
+    * `grouping` 
+    * `highestprobable` 
+    * `actualvsexpectations` 
+    * `lastgameresult` 
+    * `awaydraws` 
+    * `awayga` 
+    * `awaygf` 
+    * `awaylosses` 
+    * `awaywins` 
+    * `champion` 
+    * `hasachievedobjective` 
+    * `homedraws` 
+    * `homega` 
+    * `homegf` 
+    * `homelosses` 
+    * `homewins` 
+    * `points` 
+    * `unbeatenallcomps` 
+    * `unbeatenaway` 
+    * `unbeatenhome` 
+    * `unbeatenleague` 
+    * `yettowin` 
+  * _TeamStadiumLinks Table_ 
+    * `teamid` 
+    * `stadiumid` 
+    * `forcedhome` 
+    * `stadiumname` 
+  * _Career_ManagerPref Table_ 
+    * `boardaidifficulty` 
+    * `boardfinancialstrictness` 
+    * `bonuspercentage` 
+    * `clubformation1` 
+    * `clubformation2` 
+    * `clubformation3` 
+    * `clubformation4` 
+    * `clubformation5` 
+    * `currency` 
+    * `halflength` 
+    * `intlformation1` 
+    * `intlformation2` 
+    * `intlformation3` 
+    * `intlformation4` 
+    * `intlformation5` 
+    * `managerprefid` 
+    * `matchdifficulty` 
+    * `playasaiteam` 
+    * `skipfirsttransfer` 
+    * `stadiumid` 
+    * `startofseasonplayerwages` 
+    * `startofseasontransferbudget` 
+    * `startofseasonwagebudget` 
+    * `transferbudget` 
+    * `usedsquad` 
+    * `wagebudget` 
+  * _Career_PresignedContract Table_ 
+    * `completedate` 
+    * `exchangeplayerid` 
+    * `exchangeplayerwage` 
+    * `future_fee_or_wage_split` 
+    * `iscomingthisseason` 
+    * `isdirectapproach` 
+    * `isloanbuy` 
+    * `offeredcontracttype` 
+    * `offeredfee` 
+    * `offeredwage` 
+    * `offerteamid` 
+    * `performancebonuscount` 
+    * `performancebonustype` 
+    * `performancebonusvalue` 
+    * `playerid` 
+    * `releaseclause` 
+    * `signeddate` 
+    * `signonbonus` 
+    * `squadrole` 
+    * `teamid` 
+  * _Career_ManagerInfo Table_ 
+    * `biglossdate` 
+    * `biglossoppscore` 
+    * `biglossoppteamid` 
+    * `biglossuserscore` 
+    * `biglossuserteamid` 
+    * `bigwindate` 
+    * `bigwinoppscore` 
+    * `bigwinoppteamid` 
+    * `bigwinuserscore` 
+    * `bigwinuserteamid` 
+    * `boardconfidence` 
+    * `clubteamid` 
+    * `internationalteamid` 
+    * `losingstreak` 
+    * `managerreputation` 
+    * `playersreleasedthisseason` 
+    * `seasonobjective1` 
+    * `seasonobjective2` 
+    * `seasonobjective3` 
+    * `seasonobjectiveresult1` 
+    * `seasonobjectiveresult2` 
+    * `seasonobjectiveresult3` 
+    * `totalearnings` 
+    * `userid` 
+    * `wage` 
+  * _Career_Users Table_ 
+    * `agentname` 
+    * `clubteamid` 
+    * `firstname` 
+    * `goalnews` 
+    * `leagueid` 
+    * `leagueseasonmessagesent` 
+    * `nationalityid` 
+    * `nationalteamid` 
+    * `playertype` 
+    * `primarycompobjid` 
+    * `seasoncount` 
+    * `sponsorid` 
+    * `surname` 
+    * `userid` 
+    * `usertype` 
+    * `wage` 
+  * _Career_PlayerContract Table_ 
+    * `contract_date` 
+    * `contract_status` 
+    * `duration_months` 
+    * `isperformancebonusachieved` 
+    * `last_status_change_date` 
+    * `loan_wage_split` 
+    * `performancebonuscount` 
+    * `performancebonuscountachieved` 
+    * `performancebonustype` 
+    * `performancebonusvalue` 
+    * `playerid` 
+    * `playerrole` 
+    * `signon_bonus` 
+    * `teamid` 
+    * `wage` 
+  * _Career_Calendar Table_ 
+    * `enddate` 
+    * `currdate` 
+    * `startdate` 
+    * `setupdate` 
+    * `transferwindowend1` 
+    * `transferwindowstart1` 
+    * `transferwindowend2` 
+    * `dateid` 
+    * `objectivecheckdate` 
+    * `transferwindowstart2` 
+  * _Career_Scouts Table_ 
+    * `experience` 
+    * `firstname` 
+    * `knowledge` 
+    * `lastname` 
+    * `nationality` 
+    * `regionid` 
+    * `scoutid` 
+    * `state` 
+  * _Career_ScoutMission Table_ 
+    * `durationid` 
+    * `nationality` 
+    * `playertype` 
+    * `returningdate` 
+    * `scoutid` 
 * _Unique Player Movement_ 
   * **Unique Run Style** 
     * _Run Like:_ 
@@ -759,6 +1368,7 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * `PlayerID 35` 
 * **Match Fixing** 
 * **Fixture Edit** 
+
 ***
 ### Useful links
 * [Release Schedule](https://docs.google.com/spreadsheets/d/1XWSaUZJw8BEySWkXTpwMT1mY6xkBpoL5r1QwbA3V41c/edit?usp=sharing)
