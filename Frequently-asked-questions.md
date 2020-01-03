@@ -1,3 +1,4 @@
+
 # Frequently asked questions
 * __Can my Origin account be banned for using Live Editor?__
   - Well, I can't guarantee anything, but if you only will use it in career then, imo. for 99% no. If you will use it online then yes, sooner or later your account will be banned (even if you use it by accident, so make sure you always turn off cheat engine and restart fifa before you enter online mode)
@@ -83,6 +84,13 @@
 
 * __What does modifier do?__
   - As you probably know, game has formulas to calculate player overall basing on player attributes. `modifier` field that you can find in-game database table called `players` is responsible for modifying player overall rating without touching his attributes. Value for it can be from `-5` to `5`. For example, if player ovr calculated by the game is `80` and `modifier` value is `1` then player ovr in-game will be `81`.
+
+* __How can I make player to retire/not retire?__
+  - Change the `isretiring` field. 
+    - In Cheat table you can find it under `FIFA Database Tables -> Players Table -> Player Info` 
+![](https://i.imgur.com/qL6krow.png)
+    - In `GUI -> Players Editor`, here:
+![](https://i.imgur.com/AlSYzEW.png)
 
 * __What does the primary and secondary attributes range do?__
   - With this script you can controll base attributes of the players that your youth scout brings you. When the game is generating new player it's using these ranges to define how good player will be at the beginning of his career. Which attributes are primary and which are secondary depends on what type of players your scout is trying to find. For example for "attack minded" type, primary attributes are:
