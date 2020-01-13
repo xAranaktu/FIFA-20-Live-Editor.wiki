@@ -1,18 +1,18 @@
 # Free 5/5 Scouts script description
 
-AUTHOR:
+**AUTHOR**:
 - Aranaktu
 
-GAME VERSION:
+**GAME VERSION**:
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL:
+**RISK LEVEL**:
 - 0/5 (There is no chance that this script will harm your cm save.)
 
-DESCRIPTION:
+**DESCRIPTION**:
   All scouts you will try to hire will cost $0 and their Exp and Judgment will be 5 stars
 
-HOW TO USE:
+**HOW TO USE**:
   1. Activate script before you try to hire scout
 
 VIDEO TUTORIAL:

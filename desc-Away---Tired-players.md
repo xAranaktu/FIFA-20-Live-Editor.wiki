@@ -1,18 +1,18 @@
 # Away - Tired players script description
 
-AUTHOR:
+**AUTHOR**:
 - Aranaktu
 
-GAME VERSION:
+**GAME VERSION**:
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL:
+**RISK LEVEL**:
 - 0/5 (There is no chance that this script will harm your cm save.)
 
-DESCRIPTION:
+**DESCRIPTION**:
   All Away Team players will have always empty stamina bar.
 
-HOW TO USE:
+**HOW TO USE**:
   1. Activate the script while you are playing the match
 
 VIDEO TUTORIAL:

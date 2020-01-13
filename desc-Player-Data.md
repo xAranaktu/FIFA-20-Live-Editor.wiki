@@ -1,18 +1,18 @@
 # Player Data script description
 
-AUTHOR:
+**AUTHOR**:
 - Aranaktu
 
-GAME VERSION:
+**GAME VERSION**:
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL:
+**RISK LEVEL**:
 - 0/5 
 
-DESCRIPTION:
+**DESCRIPTION**:
   This script allows you to remove injury of any player in game game.
 
-HOW TO USE:
+**HOW TO USE**:
   Activate script before you enter "Edit Player"  in game.
 
 VIDEO TUTORIAL:

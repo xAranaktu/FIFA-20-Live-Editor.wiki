@@ -1,18 +1,18 @@
 # Match Fixing script description
 
-AUTHOR:
+**AUTHOR**:
 - Aranaktu
 
-GAME VERSION:
+**GAME VERSION**:
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL:
+**RISK LEVEL**:
 - 3/5 (This script will harm your cm save if you mess up something with your editions.)
 
-DESCRIPTION:
+**DESCRIPTION**:
   Edit score of the upcoming match.
 
-HOW TO USE:
+**HOW TO USE**:
   1. Load your career save
   2. Click on "Match-fixing" in GUI
   3. On the left chose "Match Fixing" and click on "Fix Match" button

@@ -1,16 +1,16 @@
 # Free Fly Camera script description
 
-AUTHOR: Aranaktu
+**AUTHOR**: Aranaktu
 
-GAME VERSION: Script should always work with newest version of the game which can be downloaded from Origin.
+**GAME VERSION**: Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL: 0/5 (There is no chance that this script will harm your cm save.)
+**RISK LEVEL**: 0/5 (There is no chance that this script will harm your cm save.)
 
-DESCRIPTION:
+**DESCRIPTION**:
 Free fly camera/Photo mode (call is as you want). Basically you can move camera anywhere during replays
 Tested only for "Camera: Orbit"
 
-HOW TO USE:
+**HOW TO USE**:
 1. Pause game while you are playing match.
 2. Click on "Instant Replay"
 3. Set camera on "Orbit"
@@ -30,5 +30,5 @@ L - DOWN
 NUMPAD +  - Speed Up
 NUMPAD -  - Slow Down
 
-VIDEO TUTORIAL(S):
+**VIDEO TUTORIAL(S)**:
 - https://www.youtube.com/watch?v=Jm2ePRNORfw

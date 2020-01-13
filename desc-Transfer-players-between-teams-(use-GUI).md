@@ -1,20 +1,20 @@
 # Transfer players between teams (use GUI) script description
 
-AUTHOR:
+**AUTHOR**:
 - Aranaktu
 
-GAME VERSION:
+**GAME VERSION**:
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL:
+**RISK LEVEL**:
 - 4/5 (This script will harm your cm save if you mess up something with your editions.)
 
-DESCRIPTION:
+**DESCRIPTION**:
 Transfer players between teams.
 You shouldn't use this to transfer player to your team.
 If you want to transfer player from your them to another one then just release him from contract and then create transfer with GUI.
 
-HOW TO USE:
+**HOW TO USE**:
 1. Load your career save
 2. In CT GUI go to "Transfer Players" -> "Custom Transfers" -> "New Transfer"
 3. Cheat Engine will ask you for playerid and new teamid. For example, if you want to transfer Messi to Manchester United put 158023 in first input (which is Messi playerid) and 11 in second one (which is ManUTD teamid)

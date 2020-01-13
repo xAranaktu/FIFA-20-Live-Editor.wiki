@@ -1,18 +1,18 @@
 # Hire Scouts script description
 
-AUTHOR:
+**AUTHOR**:
 - Aranaktu
 
-GAME VERSION:
+**GAME VERSION**:
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL:
+**RISK LEVEL**:
 - 3/5 (This script will harm your cm save if you mess up something with your editions.)
 
-DESCRIPTION:
+**DESCRIPTION**:
   Edit your scouts before you hire them
 
-HOW TO USE:
+**HOW TO USE**:
   1. Activate script before you try to hire scout
 
 VIDEO TUTORIAL:

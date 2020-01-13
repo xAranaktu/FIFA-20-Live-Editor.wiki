@@ -1,19 +1,19 @@
 # Change Release Clause value to 1$ script description
 
-AUTHOR:
+**AUTHOR**:
 - Aranaktu
 
-GAME VERSION:
+**GAME VERSION**:
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL:
+**RISK LEVEL**:
 - 1/5 (Very small chance that this script will harm your cm save.)
 
-DESCRIPTION:
+**DESCRIPTION**:
   This script will change release clause of all players that got an release clause and are on your shortlist in transfer hub.
   If player doesn't have any release clause then nothing will happen.
 
-HOW TO USE:
+**HOW TO USE**:
   1. Add player(s) with release clause to your shortlist in game
   2. Activate script
   3. In game go to Transfer Hub and enter shortlist

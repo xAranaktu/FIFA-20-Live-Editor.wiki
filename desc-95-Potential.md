@@ -1,18 +1,18 @@
 # 95 Potential script description
 
-AUTHOR:
+**AUTHOR**:
 - Aranaktu
 
-GAME VERSION:
+**GAME VERSION**:
 - Script should always work with newest version of the game which can be downloaded from Origin.
 
-RISK LEVEL:
+**RISK LEVEL**:
 - 0/5 (There is no chance that this script will harm your cm save.)
 
-DESCRIPTION:
+**DESCRIPTION**:
   All youth players that your scout will bring you will have 95 potential
 
-HOW TO USE:
+**HOW TO USE**:
   1. Activate script
   2. Load your game save
 
