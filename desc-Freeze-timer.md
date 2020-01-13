@@ -1,0 +1,1 @@
+# Freeze timer script description
