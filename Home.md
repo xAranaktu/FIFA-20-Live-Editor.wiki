@@ -5,8 +5,8 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
 ***
 ### Current Features available in the latest version of FIFA 20 Live Editor
 * _Non-CM Related_ 
-  * **Dont Pause Game on AltTab** 
-  * **Free Fly Camera** 
+  * **Dont Pause Game on AltTab ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Dont-Pause-Game-on-AltTab))** 
+  * **Free Fly Camera ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Free-Fly-Camera))** 
     * `Use Gamepad for camera movement` 
     * `Disable Zoom` 
     * `Camera rotation multiplier` 
@@ -18,21 +18,21 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * `RotH` 
     * `Zoom` 
   * _Game Settings_ 
-    * **Camera** 
+    * **Camera ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Camera))** 
       * `Camera Height` 
       * `Camera Zoom` 
       * `Pro Camera Zoom` 
       * `Pro Camera Speed` 
       * `Pro Camera Swing` 
 * _Play As Player_ 
-  * **Positive decision on transfer request** 
-  * **Create Transfer Offer** 
+  * **Positive decision on transfer request ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Positive-decision-on-transfer-request))** 
+  * **Create Transfer Offer ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Create-Transfer-Offer))** 
     * `New Team ID` 
     * `Current Team ID` 
     * `Transfer SUM` 
     * `Wage` 
-  * **Accomplishments** 
-    * **All -> 9999** 
+  * **Accomplishments ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Accomplishments))** 
+    * **All -> 9999 ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All---9999))** 
     * _------------------------_ 
       * `Goals scored` 
       * `Goals from Outside the Box` 
@@ -57,7 +57,7 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
       * `On Target Headers` 
       * `Passes` 
       * `Short Passes` 
-* **FIFA Database Tables** 
+* **FIFA Database Tables ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-FIFA-Database-Tables))** 
   * _Players Table_ 
     * _Player Info_ 
       * `playerid` 
@@ -667,43 +667,43 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * `returningdate` 
     * `scoutid` 
 * _Unique Player Movement_ 
-  * **Unique Run Style** 
+  * **Unique Run Style ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Unique-Run-Style))** 
     * _Run Like:_ 
-      * **Sterling (edit playerids inside script!)** 
-      * **Robben (edit playerids inside script!)** 
-      * **Messi (edit playerids inside script!)** 
-      * **Fernando Torres (edit playerids inside script!)** 
-      * **Yaya Toure (edit playerids inside script!)** 
-      * **Jordi Alba (edit playerids inside script!)** 
-      * **Luis Suarez (edit playerids inside script!)** 
-      * **Kante (edit playerids inside script!)** 
-      * **Salah (edit playerids inside script!)** 
-      * **De Bruyne (edit playerids inside script!)** 
-      * **Lukaku (edit playerids inside script!)** 
-      * **Dybala (edit playerids inside script!)** 
-      * **Pogba (edit playerids inside script!)** 
-  * **Unique Sprint Style** 
+      * **Sterling (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Sterling-(edit-playerids-inside-script!)))** 
+      * **Robben (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Robben-(edit-playerids-inside-script!)))** 
+      * **Messi (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Messi-(edit-playerids-inside-script!)))** 
+      * **Fernando Torres (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Fernando-Torres-(edit-playerids-inside-script!)))** 
+      * **Yaya Toure (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Yaya-Toure-(edit-playerids-inside-script!)))** 
+      * **Jordi Alba (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Jordi-Alba-(edit-playerids-inside-script!)))** 
+      * **Luis Suarez (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Luis-Suarez-(edit-playerids-inside-script!)))** 
+      * **Kante (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Kante-(edit-playerids-inside-script!)))** 
+      * **Salah (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Salah-(edit-playerids-inside-script!)))** 
+      * **De Bruyne (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-De-Bruyne-(edit-playerids-inside-script!)))** 
+      * **Lukaku (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Lukaku-(edit-playerids-inside-script!)))** 
+      * **Dybala (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Dybala-(edit-playerids-inside-script!)))** 
+      * **Pogba (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Pogba-(edit-playerids-inside-script!)))** 
+  * **Unique Sprint Style ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Unique-Sprint-Style))** 
     * _Sprint Like:_ 
-      * **Messi (edit playerids inside script!)** 
-      * **Cristiano Ronaldo (edit playerids inside script!)** 
-      * **Robben (edit playerids inside script!)** 
-      * **Yaya Toure (edit playerids inside script!)** 
-      * **Bale (edit playerids inside script!)** 
-      * **Pogba (edit playerids inside script!)** 
-      * **Mbappe (edit playerids inside script!)** 
-      * **Neymar (edit playerids inside script!)** 
-      * **Lukaku (edit playerids inside script!)** 
-      * **Aubameyang (edit playerids inside script!)** 
-      * **Aguero (edit playerids inside script!)** 
-      * **A. Sanchez (edit playerids inside script!)** 
-      * **Dybala (edit playerids inside script!)** 
-      * **De Bruyne (edit playerids inside script!)** 
-      * **Salah (edit playerids inside script!)** 
-      * **Jordi Alba (edit playerids inside script!)** 
-      * **Alphonso Davies (edit playerids inside script!)** 
+      * **Messi (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Messi-(edit-playerids-inside-script!)))** 
+      * **Cristiano Ronaldo (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Cristiano-Ronaldo-(edit-playerids-inside-script!)))** 
+      * **Robben (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Robben-(edit-playerids-inside-script!)))** 
+      * **Yaya Toure (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Yaya-Toure-(edit-playerids-inside-script!)))** 
+      * **Bale (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Bale-(edit-playerids-inside-script!)))** 
+      * **Pogba (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Pogba-(edit-playerids-inside-script!)))** 
+      * **Mbappe (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Mbappe-(edit-playerids-inside-script!)))** 
+      * **Neymar (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Neymar-(edit-playerids-inside-script!)))** 
+      * **Lukaku (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Lukaku-(edit-playerids-inside-script!)))** 
+      * **Aubameyang (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Aubameyang-(edit-playerids-inside-script!)))** 
+      * **Aguero (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Aguero-(edit-playerids-inside-script!)))** 
+      * **A. Sanchez (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-A.-Sanchez-(edit-playerids-inside-script!)))** 
+      * **Dybala (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Dybala-(edit-playerids-inside-script!)))** 
+      * **De Bruyne (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-De-Bruyne-(edit-playerids-inside-script!)))** 
+      * **Salah (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Salah-(edit-playerids-inside-script!)))** 
+      * **Jordi Alba (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Jordi-Alba-(edit-playerids-inside-script!)))** 
+      * **Alphonso Davies (edit playerids inside script!) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Alphonso-Davies-(edit-playerids-inside-script!)))** 
 * _Editing Player_ 
-  * **Unlock Edit Player in career menu** 
-  * **Player Data** 
+  * **Unlock Edit Player in career menu ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Unlock-Edit-Player-in-career-menu))** 
+  * **Player Data ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Player-Data))** 
     * `First Name` 
     * `Last Name` 
     * `Known As` 
@@ -713,20 +713,20 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * `Birth Day` 
     * `Kit Number` 
 * _Players Training_ 
-  * **Unlimited Training Sessions** 
-  * **More efficient training** 
+  * **Unlimited Training Sessions ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Unlimited-Training-Sessions))** 
+  * **More efficient training ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-More-efficient-training))** 
     * `Multiplier` 
-  * **Training Everyday** 
-  * **Training sim - A** 
+  * **Training Everyday ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Training-Everyday))** 
+  * **Training sim - A ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Training-sim---A))** 
 * _Manager_ 
-  * **Manager Rating - 99** 
-  * **seasoncount = 1** 
-  * **Make ManagerID editable** 
+  * **Manager Rating - 99 ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Manager-Rating---99))** 
+  * **seasoncount = 1 ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-seasoncount-=-1))** 
+  * **Make ManagerID editable ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Make-ManagerID-editable))** 
     * `ManagerID` 
-* **Club Finances** 
+* **Club Finances ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Club-Finances))** 
   * `Transfer Budget` 
-* **Hire Scouts** 
-  * **Free 5/5 Scouts** 
+* **Hire Scouts ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Hire-Scouts))** 
+  * **Free 5/5 Scouts ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Free-55-Scouts))** 
   * _Detailed Info_ 
     * _Scout 1_ 
       * `Nationality` 
@@ -763,7 +763,7 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
       * `Cost` 
       * `First Name` 
       * `Last Name` 
-* **Job Offers** 
+* **Job Offers ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Job-Offers))** 
   * _Club Team_ 
     * `Club Team ID` 
     * `Wage` 
@@ -779,41 +779,41 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * `Objective - Continent Cup` 
 * _Global Transfer Network_ 
   * _---- Scripts that needs to be activated before you load CM save ----_ 
-    * **Reveal player data (scouting players not needed)** 
+    * **Reveal player data (scouting players not needed) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Reveal-player-data-(scouting-players-not-needed)))** 
 * _Stamina_ 
   * _Mass edit players stamina in team_ 
-    * **All players stamina - 0%** 
-    * **All players stamina - 25%** 
-    * **All players stamina - 50%** 
-    * **All players stamina - 75%** 
-    * **All players stamina - 100%** 
+    * **All players stamina - 0% ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players-stamina---0%))** 
+    * **All players stamina - 25% ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players-stamina---25%))** 
+    * **All players stamina - 50% ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players-stamina---50%))** 
+    * **All players stamina - 75% ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players-stamina---75%))** 
+    * **All players stamina - 100% ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players-stamina---100%))** 
 * _Morale_ 
   * _Mass edit players morale in team_ 
-    * **All players - Very Unhappy** 
-    * **All players - Unhappy** 
-    * **All players - Content** 
-    * **All players - Happy** 
-    * **All players - Very Happy** 
+    * **All players - Very Unhappy ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---Very-Unhappy))** 
+    * **All players - Unhappy ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---Unhappy))** 
+    * **All players - Content ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---Content))** 
+    * **All players - Happy ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---Happy))** 
+    * **All players - Very Happy ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---Very-Happy))** 
   * _---- Scripts that needs to be activated before you load CM save ----_ 
-    * **Disable Morale** 
-    * **Happier players** 
+    * **Disable Morale ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Disable-Morale))** 
+    * **Happier players ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Happier-players))** 
 * _Form_ 
   * _Mass edit players form in team_ 
-    * **All players - BAD** 
-    * **All players - POOR** 
-    * **All players - OKAY** 
-    * **All players - GOOD** 
-    * **All players - EXCELLENT** 
+    * **All players - BAD ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---BAD))** 
+    * **All players - POOR ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---POOR))** 
+    * **All players - OKAY ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---OKAY))** 
+    * **All players - GOOD ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---GOOD))** 
+    * **All players - EXCELLENT ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-All-players---EXCELLENT))** 
   * _---- Scripts that needs to be activated before you load CM save ----_ 
-    * **Disable players form** 
-* **Side Changer** 
-  * **CPU vs CPU** 
-  * **Control Home Team** 
-  * **Control Away Team** 
+    * **Disable players form ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Disable-players-form))** 
+* **Side Changer ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Side-Changer))** 
+  * **CPU vs CPU ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-CPU-vs-CPU))** 
+  * **Control Home Team ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Control-Home-Team))** 
+  * **Control Away Team ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Control-Away-Team))** 
   * `Controller ID` 
 * _Youth Academy_ 
-  * **Generate new report** 
-  * **Generate players with custom ID** 
+  * **Generate new report ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Generate-new-report))** 
+  * **Generate players with custom ID ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Generate-players-with-custom-ID))** 
     * `PlayerID 1` 
     * `PlayerID 2` 
     * `PlayerID 3` 
@@ -829,45 +829,45 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * `PlayerID 13` 
     * `PlayerID 14` 
     * `PlayerID 15` 
-  * **Send scout to any country** 
+  * **Send scout to any country ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Send-scout-to-any-country))** 
     * `Nationality` 
-  * **Set up multiple scouting networks in the same country** 
+  * **Set up multiple scouting networks in the same country ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Set-up-multiple-scouting-networks-in-the-same-country))** 
   * _---- Scripts that needs to be activated before you load CM save ----_ 
-    * **15 Players per report** 
-    * **Reveal ovr and pot** 
-    * **PRIMARY_ATTRIBUTES_RANGE** 
+    * **15 Players per report ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-15-Players-per-report))** 
+    * **Reveal ovr and pot ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Reveal-ovr-and-pot))** 
+    * **PRIMARY_ATTRIBUTES_RANGE ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-PRIMARY_ATTRIBUTES_RANGE))** 
       * `Range Low` 
       * `Range High` 
-    * **SECONDARY_ATTRIBUTES_RANGE** 
+    * **SECONDARY_ATTRIBUTES_RANGE ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-SECONDARY_ATTRIBUTES_RANGE))** 
       * `Range Low` 
       * `Range High` 
-    * **Min player age for promotion = 12** 
-    * **YOUTH_PLAYER_AGE_RANGE = [12, 16]** 
-    * **Youth Player Retire At Age = 30** 
-    * **95 Potential** 
-    * **100% chance for 5* weak foot** 
-    * **100% chance for 5* skill moves** 
+    * **Min player age for promotion = 12 ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Min-player-age-for-promotion-=-12))** 
+    * **YOUTH_PLAYER_AGE_RANGE = [12, 16] ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-YOUTH_PLAYER_AGE_RANGE-=-[12,-16]))** 
+    * **Youth Player Retire At Age = 30 ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Youth-Player-Retire-At-Age-=-30))** 
+    * **95 Potential ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-95-Potential))** 
+    * **100% chance for 5* weak foot ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-100%-chance-for-5-weak-foot))** 
+    * **100% chance for 5* skill moves ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-100%-chance-for-5-skill-moves))** 
 * _Match Settings_ 
-  * **Change Stadium** 
+  * **Change Stadium ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Change-Stadium))** 
     * `StadiumID` 
-  * **Time Of Day** 
+  * **Time Of Day ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Time-Of-Day))** 
     * `Time Of Day` 
-  * **Half Length** 
+  * **Half Length ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Half-Length))** 
     * `Half Length` 
-  * **Weather** 
+  * **Weather ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Weather))** 
     * `Weather` 
 * _Sim Match Settings_ 
   * _---- Scripts that needs to be activated before you load CM save ----_ 
-    * **Max_cards = 0** 
-    * **Max_injuries = 0** 
-    * **Don't lose stamina** 
+    * **Max_cards = 0 ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Max_cards-=-0))** 
+    * **Max_injuries = 0 ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Max_injuries-=-0))** 
+    * **Don't lose stamina ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Don't-lose-stamina))** 
 * _Transfer HUB_ 
-  * **Change Release Clause value to 1$** 
-  * **Allow Transfer approach** 
-  * **Allow Loan approach** 
-  * **Transfer players between teams (use GUI)** 
+  * **Change Release Clause value to 1$ ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Change-Release-Clause-value-to-1$))** 
+  * **Allow Transfer approach ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Allow-Transfer-approach))** 
+  * **Allow Loan approach ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Allow-Loan-approach))** 
+  * **Transfer players between teams (use GUI) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Transfer-players-between-teams-(use-GUI)))** 
 * _Player Contract_ 
-  * **Contract Negotiation** 
+  * **Contract Negotiation ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Contract-Negotiation))** 
     * `Wage` 
     * `Contract Length` 
     * `Release Clause` 
@@ -876,30 +876,30 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * `Bonus Type` 
     * `Bonus Type - Count` 
     * `Bonus Type - Sum` 
-  * **Disable negotiation status checks** 
-* **Free & Unlimited Releasing Players** 
-* **Gameplay** 
-  * **Match Timer** 
-    * **End current half** 
-    * **Freeze timer** 
-    * **Reset timer** 
+  * **Disable negotiation status checks ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Disable-negotiation-status-checks))** 
+* **Free & Unlimited Releasing Players ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Free-&-Unlimited-Releasing-Players))** 
+* **Gameplay ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Gameplay))** 
+  * **Match Timer ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Match-Timer))** 
+    * **End current half ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-End-current-half))** 
+    * **Freeze timer ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Freeze-timer))** 
+    * **Reset timer ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Reset-timer))** 
     * `TIME` 
-  * **Unlimited Substitutions (USER)** 
+  * **Unlimited Substitutions (USER) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Unlimited-Substitutions-(USER)))** 
   * _Home Team_ 
-    * **Home - Unlimited Substitutions (CPU)** 
-    * **Home - Disable Substitutions (CPU)** 
-    * **Home - Injured players** 
-    * **Home - 5 stars skill moves** 
-    * **Home - NeverTired players** 
-    * **Home - Tired players** 
+    * **Home - Unlimited Substitutions (CPU) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Home---Unlimited-Substitutions-(CPU)))** 
+    * **Home - Disable Substitutions (CPU) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Home---Disable-Substitutions-(CPU)))** 
+    * **Home - Injured players ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Home---Injured-players))** 
+    * **Home - 5 stars skill moves ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Home---5-stars-skill-moves))** 
+    * **Home - NeverTired players ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Home---NeverTired-players))** 
+    * **Home - Tired players ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Home---Tired-players))** 
     * `Home - Goals scored` 
   * _Away Team_ 
-    * **Away - Unlimited Substitutions (CPU)** 
-    * **Away - Disable Substitutions (CPU)** 
-    * **Away - Injured players** 
-    * **Away - 5 stars skill moves** 
-    * **Away - NeverTired players** 
-    * **Away - Tired players** 
+    * **Away - Unlimited Substitutions (CPU) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Away---Unlimited-Substitutions-(CPU)))** 
+    * **Away - Disable Substitutions (CPU) ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Away---Disable-Substitutions-(CPU)))** 
+    * **Away - Injured players ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Away---Injured-players))** 
+    * **Away - 5 stars skill moves ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Away---5-stars-skill-moves))** 
+    * **Away - NeverTired players ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Away---NeverTired-players))** 
+    * **Away - Tired players ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Away---Tired-players))** 
     * `Away - Goals scored` 
   * _Never Tired Player IDs_ 
     * `PlayerID 1` 
@@ -937,8 +937,9 @@ FIFA Live Editor (previously known as Career Mode Cheat Table) is a tool created
     * `PlayerID 33` 
     * `PlayerID 34` 
     * `PlayerID 35` 
-* **Match Fixing** 
-* **Fixture Edit** 
+* **Match Fixing ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Match-Fixing))** 
+* **Fixture Edit ([desc](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/desc-Fixture-Edit))** 
+
 
 ***
 ### Useful links
