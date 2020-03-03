@@ -22,3 +22,5 @@
   * [Transfer players between teams in career mode](https://youtu.be/zvHtt_-0v7Y)
   * [Match schedule editor](https://www.youtube.com/watch?v=Uf6d-15VrZQ)
   * [Match-fixing](https://www.youtube.com/watch?v=73n-sZIpOx0)
+  * [Editing Formations in Manager Career Mode](https://youtu.be/ubVyl_U5PHc)
+  * [Editing any team formation in player career mode](https://www.youtube.com/watch?v=kiPrZOGvfO8 )
