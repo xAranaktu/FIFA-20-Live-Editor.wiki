@@ -44,6 +44,21 @@
 * __Can I change player head model?__
   - [Changing Player Head Model](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Changing-Player-Head-Model)
 
+* __Can I change player miniface?__
+    - It depends. Short answer is no, or it's too complicated for casual fifa player.
+    - Now if you ask why it's possible for head models?
+        - Because EA has added special field in database which alows modders to easily control it, but still we haven't got anything like that for minifaces.
+    
+    - First of all in FIFA we can distinguish three player types:
+       - Real players - Messi, Ronaldo, Bale etc. etc.
+       - Generated players - Players created by the game during career, so all regens, pregens and these which your YA scout brings you are generated players
+       - Created players - Players created by you using the player creator which is built-in inside the game.
+       
+    - Frosty is currently the main tool for editing the game. It allows you to edit almost any game file, but you can't add new files. Which means:
+        - For real players like Messi (ID: 158023) you can update his miniface, but you can't add new miniface for players which doesn't have one like Reinier (ID: 254544) for example. That's because the miniface is linked with playerid. You can find these images in frosty in path: Legacy Files -> data/ui/imgAssets/heads. For Messi you will find there his face -> p158023.dds, but you will not find Reinier -> p254544.dds 
+        - For generated players miniface is choosen by their skintonecode, headtypecode and haircolorcode. For example if your player skintonecode is 4, headtypecode is 502 and haircolorcode is 1 then his face will look like this ![](https://fifatracker.net/static/img/assets/20/youthheads/p4050201.png) (In frosty Legacy Files -> data/ui/imgAssets/youthheads/p4050201.dds). You can change upload to the game other miniface but then there is high chance that many players will have the same miniface. Editing on of the mentioned fields with Live Editor will also work, but from my experience it's hard to find the miniface which will match the headmodel in game. 
+        - For created players there isn't any tool which will allow you to change miniface.
+
 * __How can I edit player age?__
   - [Editing player age](https://github.com/xAranaktu/FIFA-20-Live-Editor/wiki/Editing-Player-Age)
 
