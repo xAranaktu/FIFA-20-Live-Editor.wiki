@@ -7,12 +7,9 @@ Also, __remember to, tick checkboxes only when you are activating scripts or ope
 
 # Installing Cheat Engine 6.8.1
 
-To run and use the FIFA 20 Live Editor you need to download and install [Cheat Engine 6.8.1](https://github.com/cheat-engine/cheat-engine/releases/download/v6.8.1/CheatEngine681.exe) . Other versions of Cheat Engine may or may not work.
-Installation process is pretty straightforward, but at some point the installator may ask you if you want to install additional software.
-![](https://i.imgur.com/J8rNxUU.png)
-Trust me, you don't need it. Better don't install it.
+To run and use the FIFA 20 Live Editor you need to download and install [Cheat Engine 6.8.1](https://mega.nz/file/JEtTTCiD#h-Py9TT5OhuJkvGq7-Sd96UaD14QA62MRfVvc30Iy8A) . I recommend to turn off your internet before you run installer if you don't want to install additional software.
 
-If you somehow never installed any software then check on youtube for tutorials -> "how to install cheat engine". There is plenty of them, showing basically how to click the "next" button in the installer. ;D
+If you somehow never installed any software then check on youtube for tutorials -> "how to install cheat engine". There is plenty of them, showing basically how to click the "next" button in the installer.
 
 # Installing FIFA 20 Live Editor
 
